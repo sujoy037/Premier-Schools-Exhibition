@@ -1,0 +1,92 @@
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer {
+    background: #1a0838;
+    color: white;
+    padding: 4rem 0 1rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns:
+        2fr 1fr 1fr 1fr;
+
+    gap: 2rem;
+}
+
+.footer h3,
+.footer h4 {
+    margin-bottom: 1rem;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, .2);
+    margin-top: 2rem;
+    padding-top: 1rem;
+    text-align: center;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media(max-width:1024px) {
+
+    .schools-track {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:768px) {
+
+    .schools-slider {
+        overflow: hidden;
+    }
+
+    .schools-track {
+        display: flex;
+        gap: 1rem;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+    }
+
+    .schools-track::-webkit-scrollbar {
+        display: none;
+    }
+
+    .school-card {
+        min-width: 85%;
+        scroll-snap-align: center;
+    }
+
+    .appointment {
+        grid-template-columns: 1fr;
+    }
+
+    .appointment__content {
+        padding: 2rem;
+    }
+
+    .appointment h2 {
+        font-size: 2rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-card {
+        min-width: 85%;
+    }
+}

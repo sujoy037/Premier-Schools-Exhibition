@@ -1,0 +1,85 @@
+/* ==========================================
+   HIGHLIGHTS
+========================================== */
+
+.highlights {
+    background:
+        linear-gradient(135deg,
+            #2b1055,
+            #4d1a91);
+
+    color: white;
+    padding: 6rem 0;
+}
+
+.highlights h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.highlight-slider {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+}
+
+.highlight-track {
+    display: flex;
+    gap: 24px;
+    transition: transform 0.5s ease;
+    will-change: transform;
+}
+
+.highlight-card {
+    flex: 0 0 calc(33.333% - 16px);
+    min-height: 230px;
+    background: #fff;
+    color: #222;
+    padding: 2rem;
+    border-radius: 16px;
+}
+
+.highlight-card {
+    min-width: 300px;
+    min-height: 230px;
+    background: white;
+    color: #222;
+    padding: 2rem;
+    border-radius: 16px;
+    flex-shrink: 0;
+}
+
+.highlight-card h3 {
+    margin-bottom: 1rem;
+}
+
+.highlight-controls {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.highlight-controls button {
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+
+    .highlight-card {
+        flex: 0 0 calc(50% - 12px);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .highlight-card {
+        flex: 0 0 100%;
+    }
+
+}
