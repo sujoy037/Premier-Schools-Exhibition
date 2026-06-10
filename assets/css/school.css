@@ -1,55 +1,21 @@
 /* ==========================================
-   SCHOOL CARDS
+   SCHOOL SECTION
 ========================================== */
 
 .schools {
     padding: 6rem 0;
-}
-
-.schools-track {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1.5rem;
-}
-
-.school-card {
-    overflow: hidden;
-    border-radius: 18px;
     background: #fff;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
-    transition: .3s;
 }
-
-.school-card:hover {
-    transform: translateY(-8px);
-}
-
-.school-card img {
-    width: 100%;
-    height: 260px;
-    object-fit: cover;
-}
-
-.school-card__content {
-    padding: 1.5rem;
-}
-
-.school-card h3 {
-    margin-bottom: .8rem;
-}
-
-.school-card p {
-    color: #666;
-}
-
-/* ==========================================
-   SCHOOLS SLIDER
-========================================== */
 
 .schools-slider {
     position: relative;
     overflow: hidden;
+    width: 100%;
 }
+
+/* ==========================================
+   TRACK
+========================================== */
 
 .schools-track {
     display: grid;
@@ -57,12 +23,16 @@
     gap: 24px;
 }
 
+/* ==========================================
+   CARD
+========================================== */
+
 .school-card {
     overflow: hidden;
     border-radius: 18px;
     background: #fff;
-    box-shadow: 0 10px 25px rgba(0,0,0,.08);
-    transition: .3s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform .3s ease;
 }
 
 .school-card:hover {
@@ -73,30 +43,60 @@
     width: 100%;
     height: 260px;
     object-fit: cover;
+    display: block;
 }
 
 .school-card__content {
     padding: 1.5rem;
 }
 
+.school-card__content h3 {
+    margin-bottom: .75rem;
+    color: #222;
+}
+
+.school-card__content p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   DOTS
+========================================== */
+
 .school-dots {
     display: none;
     justify-content: center;
+    align-items: center;
     gap: 10px;
-    margin-top: 20px;
+    margin-top: 24px;
 }
 
 .school-dot {
     width: 12px;
     height: 12px;
-    border-radius: 50%;
     border: none;
-    background: #ccc;
+    border-radius: 50%;
+    background: #d5d5d5;
     cursor: pointer;
+    transition: .3s;
 }
 
 .school-dot.active {
     background: #5b2cff;
+    transform: scale(1.15);
+}
+
+/* ==========================================
+   DESKTOP
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .schools-track {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
 }
 
 /* ==========================================
@@ -105,17 +105,30 @@
 
 @media (max-width: 992px) {
 
+    .schools {
+        padding: 5rem 0;
+    }
+
     .schools-track {
         grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .school-card img {
+        height: 220px;
     }
 
 }
 
 /* ==========================================
-   MOBILE CAROUSEL
+   MOBILE SLIDER
 ========================================== */
 
 @media (max-width: 768px) {
+
+    .schools {
+        padding: 4rem 0;
+    }
 
     .schools-slider {
         overflow: hidden;
@@ -125,6 +138,7 @@
         display: flex;
         gap: 0;
         transition: transform .4s ease;
+        width: 100%;
     }
 
     .school-card {
@@ -139,83 +153,14 @@
     .school-dots {
         display: flex;
     }
+
 }
 
 /* ==========================================
-   SCHOOL CARDS RESPONSIVE
+   SMALL MOBILE
 ========================================== */
 
-/* Laptop */
-
-@media screen and (max-width: 1200px) {
-
-    .schools-track {
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-}
-
-/* Tablet */
-
-@media screen and (max-width: 992px) {
-
-    .schools {
-        padding: 5rem 0;
-    }
-
-    .schools-track {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 1.25rem;
-    }
-
-    .school-card img {
-        height: 220px;
-    }
-
-}
-
-/* Mobile */
-
-@media screen and (max-width: 768px) {
-
-    .schools {
-        padding: 4rem 0;
-    }
-
-    .schools-track {
-        display: flex;
-        overflow-x: auto;
-        gap: 1rem;
-        scroll-snap-type: x mandatory;
-        padding-bottom: 10px;
-
-        scrollbar-width: none;
-        -ms-overflow-style: none;
-    }
-
-    .schools-track::-webkit-scrollbar {
-        display: none;
-    }
-
-    .school-card {
-        min-width: 85%;
-        flex-shrink: 0;
-        scroll-snap-align: center;
-    }
-
-    .school-card img {
-        height: 220px;
-    }
-
-}
-
-/* Small Mobile */
-
-@media screen and (max-width: 576px) {
-
-    .school-card {
-        min-width: 92%;
-    }
+@media (max-width: 576px) {
 
     .school-card img {
         height: 200px;
@@ -225,19 +170,21 @@
         padding: 1.25rem;
     }
 
-    .school-card h3 {
+    .school-card__content h3 {
         font-size: 1.1rem;
     }
 
-    .school-card p {
+    .school-card__content p {
         font-size: .95rem;
     }
 
 }
 
-/* Very Small Devices */
+/* ==========================================
+   VERY SMALL DEVICES
+========================================== */
 
-@media screen and (max-width: 360px) {
+@media (max-width: 360px) {
 
     .school-card img {
         height: 180px;

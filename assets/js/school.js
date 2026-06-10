@@ -1,6 +1,22 @@
 document.addEventListener("DOMContentLoaded", () => {
 
-    initSchoolSlider();
+    fetch("./section/school.html")
+        .then(response => response.text())
+        .then(data => {
+
+            document.getElementById("school").innerHTML = data;
+
+            initSchoolSlider();
+
+        })
+        .catch(error => {
+
+            console.error(
+                "School section loading failed:",
+                error
+            );
+
+        });
 
 });
 

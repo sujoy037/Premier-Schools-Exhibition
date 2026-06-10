@@ -1,0 +1,116 @@
+/* ====================================================
+   STATS
+==================================================== */
+
+.stats {
+    padding: 5rem 0;
+    background: #fff;
+}
+
+.stats__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.stats__card {
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.stats__card:hover {
+    transform: translateY(-5px);
+}
+
+.stats__number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #4f2ac7;
+    margin-bottom: 0.5rem;
+}
+
+.stats__label {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .stats {
+        padding: 4rem 0;
+    }
+
+    .stats__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .stats__number {
+        font-size: 2.2rem;
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .stats {
+        padding: 3rem 0;
+    }
+
+    .stats__grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .stats__card {
+        padding: 1.25rem;
+    }
+
+    .stats__number {
+        font-size: 2rem;
+    }
+
+    .stats__label {
+        font-size: 0.95rem;
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .stats {
+        padding: 2.5rem 0;
+    }
+
+    .stats__grid {
+        gap: 1rem;
+    }
+
+    .stats__card {
+        padding: 1rem;
+    }
+
+    .stats__number {
+        font-size: 1.8rem;
+    }
+
+    .stats__label {
+        font-size: 0.9rem;
+    }
+
+}
